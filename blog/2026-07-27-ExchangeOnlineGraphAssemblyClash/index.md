@@ -22,7 +22,11 @@ This is not a permissions, Conditional Access, consent, or token-cache error. It
 
 {/* truncate */}
 
-:::danger[Current status — August 17, 2026]
+:::tip[Update — December 14, 2026]
+ExchangeOnlineManagement 3.11.1 and Microsoft.Graph 2.42.0 work together in the same PowerShell 7 session. See [Exchange Online 3.11.1 and Microsoft Graph 2.42.0 work together again](/blog/exchange-online-graph-upgrade) for the tested versions, how to upgrade and what still needs care. The analysis below remains valid for older module versions.
+:::
+
+:::danger[Status — August 17, 2026]
 The Microsoft Graph PowerShell issue tracking this problem is still open and no generally available vendor fix has been confirmed. Microsoft.Graph 2.39.0 did not remove the combined-session problem in the follow-up test, so treat the workaround below as temporary and retest it whenever either module is updated.
 :::
 
