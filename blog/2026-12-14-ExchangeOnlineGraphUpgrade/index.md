@@ -10,6 +10,8 @@ In July we documented an [assembly clash between Exchange Online and Microsoft G
 
 {/* truncate */}
 
+![Update-Module Microsoft.Graph from 2.39.0 in PowerShell 7](./update-module-graph.png)
+
 ## Tested environment
 
 | Component | Version |
