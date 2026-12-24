@@ -162,7 +162,7 @@ When you pass `-License`, the CSV still includes every license assigned to each 
 :::
 
 ## Get-TenantMsolAccountSku
-List tenant SKUs with resolved names, totals, consumed, available (enabled minus consumed), and seat states (filter by name or SKU part number).
+List tenant SKUs with resolved names, totals, consumed, available (enabled minus consumed), and seat states (filter by name, SKU part number, or SKU ID).
 
 **Syntax**
 
@@ -173,7 +173,7 @@ Get-TenantMsolAccountSku [-ForceLicenseCatalogRefresh] [-Filter <String>] [-Doma
 | Parameter | Type | Description | Required | Default |
 | --- | --- | --- | :---: | --- |
 | `ForceLicenseCatalogRefresh` | Switch | Redownload license catalog cache. | No | `False` |
-| `Filter` | String | Show only licenses whose name or `SkuPartNumber` contains the provided text. | No | - |
+| `Filter` | String | Show only licenses whose name or `SkuPartNumber` contains the provided text, or whose `SkuId` is the provided ID (full GUID). | No | - |
 | `Domain` | String | Limit sample users to accounts whose `Mail`, `UserPrincipalName`, or `ProxyAddresses` belong to the domain. | No | - |
 | `SampleUsers` | Int32 | Return up to N sample users per license (requires `-Filter`). | No | `5` |
 | `IncludeSampleUsers` | Switch | Return sample users using the default limit of 5 (requires `-Filter`). | No | `False` |
